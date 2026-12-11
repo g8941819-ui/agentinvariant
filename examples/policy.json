@@ -1,0 +1,1 @@
+{"required":["lookup"],"forbidden":["delete"],"before":[{"prior":"approve","action":"send"}],"max_calls":{"lookup":2}}
